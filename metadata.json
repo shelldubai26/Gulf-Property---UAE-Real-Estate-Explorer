@@ -1,0 +1,8 @@
+
+{
+  "name": "Gulf Property - UAE Real Estate Explorer",
+  "description": "A comprehensive real estate investment platform for Dubai, Abu Dhabi, and Ras Al Khaimah, featuring interactive maps and AI-driven investment analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
